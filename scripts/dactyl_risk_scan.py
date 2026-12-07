@@ -155,11 +155,13 @@ def thickness_3d(mesh, P, tri):
     n = mesh.face_normals[tri]
     o = P - n * 1e-3
     T = np.full(len(P), np.inf)
-    loc, idx, _ = mesh.ray.intersects_location(o, -n, multiple_hits=True)
-    if len(idx):
-        d = np.linalg.norm(loc - o[idx], axis=1)
-        ok = d > 2e-3
-        np.minimum.at(T, idx[ok], d[ok])
+    for s0 in range(0, len(P), 500):            # chunks: rtree ray casting is memory hungry
+        sl = slice(s0, s0 + 500)
+        loc, idx, _ = mesh.ray.intersects_location(o[sl], -n[sl], multiple_hits=True)
+        if len(idx):
+            d = np.linalg.norm(loc - o[sl][idx], axis=1)
+            ok = d > 2e-3
+            np.minimum.at(T, idx[ok] + s0, d[ok])
     return T
 
 
@@ -241,8 +243,10 @@ def scan(m_user, vis, R, a, name, outdir):
     zs = np.arange(h * 0.5, zmax, h)
     if a.max_layers and len(zs) > a.max_layers:
         zs = zs[:: int(math.ceil(len(zs) / a.max_layers))]
-    secs = mb.section_multiplane(plane_origin=[0, 0, 0], plane_normal=[0, 0, 1],
-                                 heights=list(zs))
+    secs = []
+    for s0 in range(0, len(zs), 100):           # chunks keep memory bounded on large meshes
+        secs += mb.section_multiplane(plane_origin=[0, 0, 0], plane_normal=[0, 0, 1],
+                                      heights=list(zs[s0:s0 + 100]))
     d = a.nozzle
     r_drop, r_exp, r_single = 0.125 * d, 0.425 * d, 0.85 * d
     hb = math.radians(a.corner_deg) / 2
