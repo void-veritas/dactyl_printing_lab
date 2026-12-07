@@ -8,6 +8,7 @@
 | 02 | Mechanical Engineer | Жёсткость, коробление, посадки свитчей и вставок, анизотропия, разрезка | `docs/research/02-mechanical-engineering.md` |
 | 03 | CNC / G-code analyst | Настройки слайсера, траектории, ZAA/непланарность, CLI и анализ G-code | `docs/research/03-gcode-slicer.md` |
 | 04 | Geometry / Orientation | Анализ меша, ориентация и разрезка так, чтобы лицевые поверхности были стенками | `docs/research/04-geometry-orientation.md`, `scripts/orientation_analysis.py` |
+| 06 | Lab head (завлаб) | Решает go/no-go для каждой печати и для «производства»; ведёт stage-gate | `docs/roles/06-lab-head.md`, `docs/reviews/00-lab-head-decision.md` |
 | 05 | Metrology / QA | Купоны, фото-протокол, метрика видимости линий, журнал экспериментов | `docs/research/05-metrology-qa.md`, `scripts/coupons/`, `scripts/qa/`, `experiments/` |
 
 ## Правила работы ролей
