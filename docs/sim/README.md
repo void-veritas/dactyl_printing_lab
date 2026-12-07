@@ -23,3 +23,5 @@ xvfb-run -a prusa-slicer --export-gcode --layer-height 0.16 --nozzle-diameter 0.
 python3 -I scripts/gcode_surface_view.py --gcode diag45.gcode --mesh diag45.stl --user-mesh top.stl --up y --out diag45-thumb.png --roi 0,60,60,133
 python3 -I scripts/render_orientation_maps.py top.stl --up y --out maps.png --orient upright@0,0,1 --orient diag45@0.54,0.45,0.71 --orient diag55@-0.41,-0.71,0.57
 ```
+
+Повтор в настоящем OrcaSlicer 2.5.3 с профилями X2D + Bambu ABS-GF и тест ZAA: [`orca/README.md`](orca/README.md).
