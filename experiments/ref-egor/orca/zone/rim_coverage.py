@@ -6,7 +6,7 @@ from shapely.ops import unary_union
 from scipy.spatial import cKDTree
 g,meshf,zonef,dx,dy=sys.argv[1],sys.argv[2],sys.argv[3],float(sys.argv[4]),float(sys.argv[5])
 m=trimesh.load(meshf,process=False); m.apply_translation([dx,dy,0])
-Z=np.load(zonef); pts,_=trimesh.sample.sample_surface_even(m.submesh([np.flatnonzero(Z)],append=True),20000)
+Z=np.load(zonef); pts,_=trimesh.sample.sample_surface(m.submesh([np.flatnonzero(Z)],append=True),60000)
 S=z.parse(g); mod=[s for s in S if s[6] not in z.SUP and s[6] not in ('Brim','Skirt','Custom','?')]
 by={}
 for s in mod: by.setdefault(round(s[4],3),[]).append(s)
@@ -25,6 +25,6 @@ for i,zz in enumerate(zs):
   tot+=A.area;miss+=M.area;rows.append((zz,round(A.area,2),round(M.area,2)))
 print(g.split('/')[-1],'rim-neighbourhood area',round(tot,1),'missing',round(miss,1),f'{100*miss/max(tot,1e-9):.1f}%')
 r=np.array(rows); 
-for lo in range(50,160,10):
+for lo in range(0,160,10):
   k=(r[:,0]>=lo)&(r[:,0]<lo+10)
   if k.any(): print(f' z{lo}-{lo+10}: {100*r[k,2].sum()/r[k,1].sum():.1f}% missing of {r[k,1].sum():.0f}')
