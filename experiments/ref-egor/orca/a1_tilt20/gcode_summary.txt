@@ -1,0 +1,6 @@
+; model printing time: 9h 8m 47s; total estimated time: 9h 15m 15s
+; total layer number: 2367
+; filament used [mm] = 30498.52
+; filament used [cm3] = 73.36
+; filament used [g] = 96.83
+outer wall: X 54.60..109.05 Y 26.62..172.65  all extrusions: X -13.50..114.96 Y -2.50..172.65
