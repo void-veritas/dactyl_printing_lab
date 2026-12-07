@@ -8,6 +8,7 @@ mesh,segs,rotf,maskf=sys.argv[1:5]
 T=load(mesh)
 if rotf!='-':
     R=np.loadtxt(rotf); T=T@R[:,:3].T; T[...,2]-=T[...,2].min()
+    if np.linalg.det(R[:,:3])<0: T=T[:,[0,2,1]]   # mirror: keep outward normals
 mask=np.load(maskf)
 a,F=pickle.load(open(segs,'rb')); inv={v:k for k,v in F.items()}; fe=a[:,5]
 ow=a[fe==inv['Outer wall']]; V=T.reshape(-1,3)

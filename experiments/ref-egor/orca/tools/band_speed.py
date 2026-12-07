@@ -14,5 +14,5 @@ t=cKDTree(np.c_[R[:,0],R[:,1],R[:,2]*3]); near=np.zeros(len(R),bool)
 for i in t.query_ball_point(np.c_[S[:,0],S[:,1],S[:,2]*3],0.8):
     near[i]=True
 L=R[near,3]; v=R[near,4]
-out={b:round(float(L[(v>lo)&(v<=hi)].sum()/L.sum()*100),1) for b,(lo,hi) in {'<=5':(0,5.01),'5-10':(5.01,10.01),'10-20':(10.01,20.01),'20-40':(20.01,40.01),'>40':(40.01,1e9)}.items()}
+out={b:round(float(L[(v>lo)&(v<=hi)].sum()/L.sum()*100),1) for b,(lo,hi) in {'<=5':(0,5.01),'<=25':(0,25.01),'5-10':(5.01,10.01),'10-20':(10.01,20.01),'20-40':(20.01,40.01),'>40':(40.01,1e9)}.items()}
 print(json.dumps({'band_outer_wall_len_mm':round(float(L.sum())),'speed_share_pct':out}))
