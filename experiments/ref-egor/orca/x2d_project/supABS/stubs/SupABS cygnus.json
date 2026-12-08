@@ -1,0 +1,10 @@
+{
+ "type": "filament",
+ "from": "User",
+ "inherits": "Bambu Support for ABS @BBL X2D",
+ "name": "Bambu Support for ABS @BBL X2D - cygnus",
+ "filament_settings_id": [
+  "Bambu Support for ABS @BBL X2D - cygnus"
+ ],
+ "version": "2.5.0.0"
+}
