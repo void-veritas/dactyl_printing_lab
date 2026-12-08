@@ -1,0 +1,19 @@
+{
+ "type": "filament",
+ "from": "User",
+ "inherits": "Bambu ABS-GF @BBL X2D 0.4 nozzle",
+ "name": "ABSGF04 full",
+ "filament_settings_id": [
+  "ABSGF04 full"
+ ],
+ "activate_chamber_temp_control": [
+  "1"
+ ],
+ "version": "2.5.0.0",
+ "filament_prime_volume_nc": [
+  "90"
+ ],
+ "filament_prime_volume": [
+  "90"
+ ]
+}
