@@ -10,6 +10,12 @@ zout=zipfile.ZipFile(dst,'w',zipfile.ZIP_DEFLATED)
 for it in zin.infolist():
     data=zin.read(it.filename)
     if it.filename=='Metadata/project_settings.config': data=json.dumps(d,indent=4).encode()
+    if it.filename=='Metadata/model_settings.config' and len(sys.argv)>3:   # e.g. "1 2": manual filament->nozzle map on every plate
+        t=data.decode(); import re
+        t=t.replace('<metadata key="filament_map_mode" value="Auto For Flush"/>','<metadata key="filament_map_mode" value="Manual"/>')
+        t=re.sub(r'<metadata key="filament_maps" value="[^"]*"/>','',t)
+        t=t.replace('<metadata key="filament_map_mode" value="Manual"/>','<metadata key="filament_map_mode" value="Manual"/>\n    <metadata key="filament_maps" value="%s"/>'%sys.argv[3])
+        data=t.encode()
     zout.writestr(it,data)
 zout.close()
 print(src,'->',dst); print(' before',before); print(' after ',{k:d.get(k) for k in before}); print(' inherits_group',ig); print(' diffs',d.get('different_settings_to_system'))
