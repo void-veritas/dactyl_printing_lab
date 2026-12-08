@@ -39,3 +39,15 @@
 Поддержки и их покрытие на R и S одинаковые: поддержек под полосой нет, кроме покраски Егора. S меняет только скорость. Обдув у ABS-GF на полосе около 29 %, он одинаковый на обеих пластинах.
 
 Файлы: `plate{1,2}_arc.gcode.gz` (G-code файла как есть), `plate{1,2}_arc.statistics.json`, `plate{1,2}_noarc.statistics.json`, `plate{1,2}_metrics.json`, `plate{1,2}.config.txt`, `stubs/`, `export_cli.log`.
+
+## Исправление 2026-12-08: `*_fixed.3mf` с системными именами пресетов
+
+Первые версии ссылались на пользовательские пресеты, которые есть только в рабочей копии datadir на Маке («Bambu ABS-GF @BBL X2D - chamber ctl», «Bambu Lab X2D 0.4 nozzle - hardened (cygnus)», «0.12mm cygnus ... @BBL X2D»). У Егора в Bambu Studio их нет, и филамент подменялся дефолтным (Silk PLA).
+
+В `*_fixed.3mf` указаны системные имена, как в установленном Bambu Studio 02.09.02.62 (`~/Library/Application Support/BambuStudio/system/BBL`):
+- принтер `Bambu Lab X2D 0.4 nozzle`, процесс `0.16mm Standard @BBL X2D`;
+- филамент `Bambu ABS-GF @BBL X2D 0.4 nozzle` (`filament_ids` GFB50) и для supABS `Bambu Support for ABS @BBL X2D 0.4 nozzle` (GFS06). Варианты без «0.4 nozzle» в Bambu Studio совместимы только с соплами 0.6/0.8, поэтому для 0.4 нужны именно эти.
+
+Сами значения остались в проекте как изменения поверх системных: слой 0.12, 3 стенки, tree slim 31°, top_z 0.15, только от стола (R/S), камера с контролем 60 °C, `nozzle_type = hardened_steel`, настройки объекта S, параметры supABS. Значения взяты из этих же системных 0.4-пресетов (стабы `ABSGF04 tmp`, `SupABS04 tmp`), имена заменены скриптом `../tools/fix_presets.py`.
+
+Проверка перенарезкой в Orca 2.5.3: время, граммы, поддержки и башня совпали с прежними до 0.1 г и минуты (R 8 ч 28 мин / 93.3 г; S 11 ч 24 мин / 93.3 г; S+supABS 28 ч 49 мин / 185.3 г; S+K1paint 12 ч 05 мин / 100.5 г). Температуры 270 / 260 (первый слой), поток 0.95, макс. объёмная скорость 12 (Support for ABS 6). Сам Bambu Studio CLI на Маке не запускался, чтобы не трогать его настройки.
