@@ -1,0 +1,21 @@
+[vis] casting rays: 14228 faces x 61 view dirs ...
+mesh: experiments/exp001/thumb_piece_upright.stl
+faces=14228 area=21268 mm2  user-frame extent=[75.0, 77.9, 47.3] mm
+visible area (vis>=0.05) = 12020 mm2 (56.5% of total); vis-weighted = 5539 mm2
+layer_h=0.16  overhang_limit=64.0 deg from vertical
+
+orientation     build_dir(user)          shallow<30   flat slope<45   wall supVis% supTot mm2 cusp um  extent
+upright         [0.0, 0.0, 1.0]               23.91    0.0    46.35  53.45    0.02       1044    89.8  [75.0, 77.9, 47.3]
+flipped         [0.0, 0.0, -1.0]               0.22    0.0    46.35  53.45   15.51        935    89.8  [75.0, 77.9, 47.3]
+
+visibility-weighted slope histogram (% of visible area), phi = normal vs build +Z:
+  upright: flat_up 0-3=0.0, up 3-15=4.96, up 15-30=18.96, up 30-45=21.79, up 45-60=0.18, wall 60-120=53.45, down 120-135=0.03, down 135-177 (support)=0.64, flat_down 177-180=0.0
+  flipped: flat_up 0-3=0.0, up 3-15=0.0, up 15-30=0.22, up 30-45=0.43, up 45-60=0.03, wall 60-120=53.45, down 120-135=0.18, down 135-177 (support)=45.71, flat_down 177-180=0.0
+
+search over 400 build directions; best 5 by score (= 1.0*shallow + 2.0*supVis + 0.2*supTot%):
+  tilt   azim shallow<30 slope<45 supVis% supTot mm2   score  extent
+ 154.5 -121.7       0.02    40.56     0.0          0     0.0  [64.7, 82.4, 58.5]
+ 130.4   51.2       0.03    28.65     0.0          0     0.0  [71.5, 92.1, 64.2]
+ 135.4   63.6       0.03    27.99     0.0          0     0.0  [73.0, 92.3, 65.6]
+ 146.9 -134.1       0.03    36.17     0.0          0     0.0  [61.9, 83.2, 58.7]
+ 149.6 -101.6       0.03    35.18     0.0          0     0.0  [69.9, 83.7, 66.9]

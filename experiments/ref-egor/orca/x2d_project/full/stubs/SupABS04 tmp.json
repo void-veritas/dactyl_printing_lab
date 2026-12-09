@@ -1,0 +1,10 @@
+{
+ "type": "filament",
+ "from": "User",
+ "inherits": "Bambu Support for ABS @BBL X2D 0.4 nozzle",
+ "name": "SupABS04 tmp",
+ "filament_settings_id": [
+  "SupABS04 tmp"
+ ],
+ "version": "2.5.0.0"
+}

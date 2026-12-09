@@ -1,0 +1,54 @@
+{
+ "type": "process",
+ "from": "User",
+ "inherits": "0.16mm Standard @BBL X2D",
+ "name": "0.12mm cygnus FULL 2up @BBL X2D",
+ "print_settings_id": "0.12mm cygnus FULL 2up @BBL X2D",
+ "version": "2.5.0.0",
+ "layer_height": "0.12",
+ "wall_loops": "3",
+ "enable_support": "1",
+ "support_type": "tree(auto)",
+ "support_style": "tree_slim",
+ "support_threshold_angle": "31",
+ "support_top_z_distance": "0",
+ "support_on_build_plate_only": "0",
+ "support_filament": "1",
+ "support_interface_filament": "2",
+ "support_interface_not_for_body": "1",
+ "support_bottom_z_distance": "0",
+ "support_interface_top_layers": "3",
+ "support_interface_spacing": "0.2",
+ "enable_prime_tower": "1",
+ "support_interface_bottom_layers": "2",
+ "support_interface_speed": [
+  "50",
+  "50"
+ ],
+ "prime_volume": "90",
+ "flush_into_infill": "1",
+ "flush_into_support": "1",
+ "wipe_tower_x": [
+  "140"
+ ],
+ "wipe_tower_y": [
+  "20"
+ ],
+ "brim_type": "outer_only",
+ "brim_width": "5",
+ "skirt_loops": "0",
+ "initial_layer_speed": [
+  "30",
+  "30"
+ ],
+ "initial_layer_infill_speed": [
+  "60",
+  "60"
+ ],
+ "tree_support_auto_brim": "1",
+ "filament_map_mode": "Manual",
+ "filament_map": [
+  "1",
+  "2"
+ ]
+}
