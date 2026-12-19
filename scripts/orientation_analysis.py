@@ -111,10 +111,11 @@ def visibility_weights(m: trimesh.Trimesh, dirs: np.ndarray, eps: float = 0.02,
         idx = np.nonzero(facing)[0]
         if len(idx) == 0:
             continue
-        origins = c[idx]
-        vecs = np.repeat(d[None, :], len(idx), axis=0)
-        hit = (scene if scene is not None else m).ray.intersects_any(origins, vecs)
-        vis[idx[~hit]] += 1.0
+        tgt = scene if scene is not None else m
+        for s0 in range(0, len(idx), 2000):     # chunks: rtree ray casting is memory hungry
+            ii = idx[s0:s0 + 2000]
+            hit = tgt.ray.intersects_any(c[ii], np.repeat(d[None, :], len(ii), axis=0))
+            vis[ii[~hit]] += 1.0
     return vis / len(dirs)
 
 

@@ -1,0 +1,20 @@
+{
+ "type": "machine",
+ "from": "User",
+ "inherits": "Bambu Lab A1 mini 0.4 nozzle",
+ "name": "A1M sim",
+ "printer_settings_id": "A1M sim",
+ "version": "2.5.0.0",
+ "machine_max_acceleration_travel": [
+  "9000",
+  "9000"
+ ],
+ "machine_max_acceleration_x": [
+  "20000",
+  "20000"
+ ],
+ "machine_max_acceleration_y": [
+  "20000",
+  "20000"
+ ]
+}

@@ -1,0 +1,488 @@
+[
+ {
+  "facet": 5,
+  "hull_facet_area": 244,
+  "tilt_from_ref_deg": 0.0,
+  "bed_contact_mm2": 275,
+  "band_lt31": 0,
+  "band_31_45": 1349,
+  "band_45_60": 546,
+  "band_ge60": 0,
+  "part_lt31_mm2": 1154,
+  "upfacing_lt15_mm2": 403,
+  "height": 153.8,
+  "rotvec_deg": [
+   0.0,
+   -0.0,
+   0.0
+  ]
+ },
+ {
+  "facet": 11,
+  "hull_facet_area": 536,
+  "tilt_from_ref_deg": 42.4,
+  "bed_contact_mm2": 16,
+  "band_lt31": 342,
+  "band_31_45": 745,
+  "band_45_60": 665,
+  "band_ge60": 143,
+  "part_lt31_mm2": 1791,
+  "upfacing_lt15_mm2": 1242,
+  "height": 112.2,
+  "rotvec_deg": [
+   7.23,
+   -41.82,
+   0.0
+  ]
+ },
+ {
+  "facet": 1,
+  "hull_facet_area": 428,
+  "tilt_from_ref_deg": 42.5,
+  "bed_contact_mm2": 0,
+  "band_lt31": 1507,
+  "band_31_45": 0,
+  "band_45_60": 316,
+  "band_ge60": 72,
+  "part_lt31_mm2": 5830,
+  "upfacing_lt15_mm2": 2251,
+  "height": 124.8,
+  "rotvec_deg": [
+   -37.2,
+   -20.49,
+   0.0
+  ]
+ },
+ {
+  "facet": 4,
+  "hull_facet_area": 965,
+  "tilt_from_ref_deg": 45.3,
+  "bed_contact_mm2": 0,
+  "band_lt31": 1507,
+  "band_31_45": 120,
+  "band_45_60": 216,
+  "band_ge60": 52,
+  "part_lt31_mm2": 4651,
+  "upfacing_lt15_mm2": 742,
+  "height": 116.7,
+  "rotvec_deg": [
+   -33.69,
+   -30.34,
+   0.0
+  ]
+ },
+ {
+  "facet": 23,
+  "hull_facet_area": 253,
+  "tilt_from_ref_deg": 67.8,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 46,
+  "band_45_60": 0,
+  "band_ge60": 1848,
+  "part_lt31_mm2": 6725,
+  "upfacing_lt15_mm2": 1384,
+  "height": 77.2,
+  "rotvec_deg": [
+   -9.53,
+   67.14,
+   0.0
+  ]
+ },
+ {
+  "facet": 12,
+  "hull_facet_area": 1557,
+  "tilt_from_ref_deg": 72.5,
+  "bed_contact_mm2": 184,
+  "band_lt31": 0,
+  "band_31_45": 60,
+  "band_45_60": 282,
+  "band_ge60": 1553,
+  "part_lt31_mm2": 4626,
+  "upfacing_lt15_mm2": 2380,
+  "height": 104.5,
+  "rotvec_deg": [
+   68.52,
+   -23.75,
+   0.0
+  ]
+ },
+ {
+  "facet": 6,
+  "hull_facet_area": 207,
+  "tilt_from_ref_deg": 77.3,
+  "bed_contact_mm2": 39,
+  "band_lt31": 2,
+  "band_31_45": 110,
+  "band_45_60": 230,
+  "band_ge60": 1553,
+  "part_lt31_mm2": 3757,
+  "upfacing_lt15_mm2": 1844,
+  "height": 100.9,
+  "rotvec_deg": [
+   67.48,
+   -37.77,
+   0.0
+  ]
+ },
+ {
+  "facet": 22,
+  "hull_facet_area": 1845,
+  "tilt_from_ref_deg": 89.0,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 46,
+  "band_ge60": 1848,
+  "part_lt31_mm2": 7936,
+  "upfacing_lt15_mm2": 3883,
+  "height": 40.9,
+  "rotvec_deg": [
+   -5.4,
+   88.85,
+   0.0
+  ]
+ },
+ {
+  "facet": 10,
+  "hull_facet_area": 1409,
+  "tilt_from_ref_deg": 89.4,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 46,
+  "band_ge60": 1848,
+  "part_lt31_mm2": 8213,
+  "upfacing_lt15_mm2": 3903,
+  "height": 41.2,
+  "rotvec_deg": [
+   -2.1,
+   89.35,
+   0.0
+  ]
+ },
+ {
+  "facet": 25,
+  "hull_facet_area": 691,
+  "tilt_from_ref_deg": 91.4,
+  "bed_contact_mm2": 8,
+  "band_lt31": 0,
+  "band_31_45": 203,
+  "band_45_60": 139,
+  "band_ge60": 1553,
+  "part_lt31_mm2": 6712,
+  "upfacing_lt15_mm2": 4718,
+  "height": 41.7,
+  "rotvec_deg": [
+   8.06,
+   -91.01,
+   0.0
+  ]
+ },
+ {
+  "facet": 2,
+  "hull_facet_area": 1691,
+  "tilt_from_ref_deg": 93.0,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 0,
+  "band_ge60": 1895,
+  "part_lt31_mm2": 7550,
+  "upfacing_lt15_mm2": 599,
+  "height": 54.2,
+  "rotvec_deg": [
+   25.95,
+   89.29,
+   0.0
+  ]
+ },
+ {
+  "facet": 8,
+  "hull_facet_area": 588,
+  "tilt_from_ref_deg": 95.4,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 43,
+  "band_ge60": 1852,
+  "part_lt31_mm2": 7998,
+  "upfacing_lt15_mm2": 3082,
+  "height": 49.7,
+  "rotvec_deg": [
+   -15.88,
+   94.08,
+   0.0
+  ]
+ },
+ {
+  "facet": 24,
+  "hull_facet_area": 2036,
+  "tilt_from_ref_deg": 95.9,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 85,
+  "band_45_60": 256,
+  "band_ge60": 1553,
+  "part_lt31_mm2": 7615,
+  "upfacing_lt15_mm2": 3737,
+  "height": 46.3,
+  "rotvec_deg": [
+   -6.44,
+   -95.65,
+   0.0
+  ]
+ },
+ {
+  "facet": 32,
+  "hull_facet_area": 373,
+  "tilt_from_ref_deg": 96.9,
+  "bed_contact_mm2": 5,
+  "band_lt31": 0,
+  "band_31_45": 107,
+  "band_45_60": 235,
+  "band_ge60": 1553,
+  "part_lt31_mm2": 6936,
+  "upfacing_lt15_mm2": 3623,
+  "height": 46.8,
+  "rotvec_deg": [
+   11.31,
+   -96.28,
+   0.0
+  ]
+ },
+ {
+  "facet": 13,
+  "hull_facet_area": 1705,
+  "tilt_from_ref_deg": 97.7,
+  "bed_contact_mm2": 4,
+  "band_lt31": 0,
+  "band_31_45": 93,
+  "band_45_60": 248,
+  "band_ge60": 1553,
+  "part_lt31_mm2": 7350,
+  "upfacing_lt15_mm2": 4061,
+  "height": 46.3,
+  "rotvec_deg": [
+   7.57,
+   -97.45,
+   0.0
+  ]
+ },
+ {
+  "facet": 3,
+  "hull_facet_area": 455,
+  "tilt_from_ref_deg": 104.5,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 0,
+  "band_ge60": 1895,
+  "part_lt31_mm2": 7751,
+  "upfacing_lt15_mm2": 2269,
+  "height": 60.8,
+  "rotvec_deg": [
+   -7.09,
+   104.27,
+   0.0
+  ]
+ },
+ {
+  "facet": 18,
+  "hull_facet_area": 882,
+  "tilt_from_ref_deg": 111.6,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 0,
+  "band_ge60": 1895,
+  "part_lt31_mm2": 3644,
+  "upfacing_lt15_mm2": 765,
+  "height": 97.8,
+  "rotvec_deg": [
+   -66.62,
+   -89.5,
+   0.0
+  ]
+ },
+ {
+  "facet": 20,
+  "hull_facet_area": 90,
+  "tilt_from_ref_deg": 112.1,
+  "bed_contact_mm2": 98,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 100,
+  "band_ge60": 1795,
+  "part_lt31_mm2": 5012,
+  "upfacing_lt15_mm2": 797,
+  "height": 115.2,
+  "rotvec_deg": [
+   -100.36,
+   -49.87,
+   0.0
+  ]
+ },
+ {
+  "facet": 19,
+  "hull_facet_area": 223,
+  "tilt_from_ref_deg": 112.7,
+  "bed_contact_mm2": 147,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 85,
+  "band_ge60": 1810,
+  "part_lt31_mm2": 4889,
+  "upfacing_lt15_mm2": 539,
+  "height": 115.0,
+  "rotvec_deg": [
+   -99.91,
+   -52.06,
+   0.0
+  ]
+ },
+ {
+  "facet": 9,
+  "hull_facet_area": 135,
+  "tilt_from_ref_deg": 114.2,
+  "bed_contact_mm2": 95,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 52,
+  "band_ge60": 1843,
+  "part_lt31_mm2": 4830,
+  "upfacing_lt15_mm2": 527,
+  "height": 115.2,
+  "rotvec_deg": [
+   -99.57,
+   -55.82,
+   0.0
+  ]
+ },
+ {
+  "facet": 17,
+  "hull_facet_area": 374,
+  "tilt_from_ref_deg": 115.8,
+  "bed_contact_mm2": 93,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 17,
+  "band_ge60": 1878,
+  "part_lt31_mm2": 3322,
+  "upfacing_lt15_mm2": 515,
+  "height": 116.0,
+  "rotvec_deg": [
+   -99.6,
+   -59.08,
+   0.0
+  ]
+ },
+ {
+  "facet": 26,
+  "hull_facet_area": 149,
+  "tilt_from_ref_deg": 119.9,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 0,
+  "band_ge60": 1895,
+  "part_lt31_mm2": 4443,
+  "upfacing_lt15_mm2": 1730,
+  "height": 83.9,
+  "rotvec_deg": [
+   -29.35,
+   116.25,
+   0.0
+  ]
+ },
+ {
+  "facet": 27,
+  "hull_facet_area": 172,
+  "tilt_from_ref_deg": 121.6,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 0,
+  "band_ge60": 1895,
+  "part_lt31_mm2": 4023,
+  "upfacing_lt15_mm2": 1282,
+  "height": 88.7,
+  "rotvec_deg": [
+   7.95,
+   121.33,
+   0.0
+  ]
+ },
+ {
+  "facet": 7,
+  "hull_facet_area": 354,
+  "tilt_from_ref_deg": 125.1,
+  "bed_contact_mm2": 104,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 0,
+  "band_ge60": 1895,
+  "part_lt31_mm2": 3170,
+  "upfacing_lt15_mm2": 454,
+  "height": 125.2,
+  "rotvec_deg": [
+   -101.07,
+   -73.8,
+   0.0
+  ]
+ },
+ {
+  "facet": 16,
+  "hull_facet_area": 464,
+  "tilt_from_ref_deg": 125.5,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 0,
+  "band_ge60": 1895,
+  "part_lt31_mm2": 2117,
+  "upfacing_lt15_mm2": 0,
+  "height": 98.9,
+  "rotvec_deg": [
+   54.9,
+   112.85,
+   0.0
+  ]
+ },
+ {
+  "facet": 0,
+  "hull_facet_area": 647,
+  "tilt_from_ref_deg": 141.3,
+  "bed_contact_mm2": 50,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 0,
+  "band_ge60": 1895,
+  "part_lt31_mm2": 4509,
+  "upfacing_lt15_mm2": 438,
+  "height": 125.8,
+  "rotvec_deg": [
+   103.23,
+   -96.5,
+   0.0
+  ]
+ },
+ {
+  "facet": 15,
+  "hull_facet_area": 315,
+  "tilt_from_ref_deg": 148.8,
+  "bed_contact_mm2": 0,
+  "band_lt31": 0,
+  "band_31_45": 0,
+  "band_45_60": 0,
+  "band_ge60": 1895,
+  "part_lt31_mm2": 6114,
+  "upfacing_lt15_mm2": 3000,
+  "height": 132.9,
+  "rotvec_deg": [
+   143.87,
+   -37.94,
+   0.0
+  ]
+ }
+]

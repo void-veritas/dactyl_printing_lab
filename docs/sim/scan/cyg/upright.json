@@ -1,0 +1,131 @@
+{
+ "name": "upright",
+ "build_dir_in_user_frame": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "height_mm": 47.3,
+ "layers_scanned": 296,
+ "params": {
+  "layer_h": 0.16,
+  "walls": 4,
+  "nozzle": 0.4,
+  "w_ext": 0.42,
+  "w_in": 0.45,
+  "support_deg": 64.0,
+  "vis_thr": 0.05,
+  "corner_deg": 60.0,
+  "tip_area": 4.0,
+  "thin3d": 0.68
+ },
+ "thresholds": {
+  "fill_deg": 5.17,
+  "inner_deg": 20.85,
+  "terrace_deg": 30.0,
+  "oh_mild_deg": 45.0,
+  "oh_support_deg": 64.0,
+  "wall_band_mm": 1.77
+ },
+ "faces": {
+  "FLAT_TOP": {
+   "area_mm2": 0.0,
+   "visible_area_mm2": 0.0,
+   "vis_weighted_pct": 0.0
+  },
+  "FILL": {
+   "area_mm2": 0.0,
+   "visible_area_mm2": 0.0,
+   "vis_weighted_pct": 0.0
+  },
+  "INNER": {
+   "area_mm2": 650.4,
+   "visible_area_mm2": 650.4,
+   "vis_weighted_pct": 10.88
+  },
+  "TERRACE": {
+   "area_mm2": 902.0,
+   "visible_area_mm2": 902.0,
+   "vis_weighted_pct": 13.04
+  },
+  "OK_UP": {
+   "area_mm2": 8331.6,
+   "visible_area_mm2": 6495.8,
+   "vis_weighted_pct": 59.29
+  },
+  "WALL": {
+   "area_mm2": 2366.4,
+   "visible_area_mm2": 979.5,
+   "vis_weighted_pct": 5.28
+  },
+  "OK_DOWN": {
+   "area_mm2": 5155.4,
+   "visible_area_mm2": 2981.8,
+   "vis_weighted_pct": 10.87
+  },
+  "OH_MILD": {
+   "area_mm2": 2818.2,
+   "visible_area_mm2": 10.0,
+   "vis_weighted_pct": 0.62
+  },
+  "OH_SUPPORT": {
+   "area_mm2": 1044.1,
+   "visible_area_mm2": 0.0,
+   "vis_weighted_pct": 0.02
+  }
+ },
+ "sharp_edges": {
+  "mesh_watertight": true,
+  "mesh_winding_consistent": true,
+  "fold_defect_length_mm": 0.0,
+  "max_interior_deg": 60.0,
+  "length_mm": 33.9,
+  "visible_length_mm": 26.3,
+  "visible_along_layers_mm": 22.7,
+  "visible_across_layers_mm": 3.6
+ },
+ "slices": {
+  "DROP": {
+   "count": 295,
+   "area_mm2": 3.13,
+   "visible_count": 103,
+   "visible_area_mm2": 0.46,
+   "z_layers": 154
+  },
+  "EXPAND": {
+   "count": 226,
+   "area_mm2": 24.61,
+   "visible_count": 48,
+   "visible_area_mm2": 2.21,
+   "z_layers": 127
+  },
+  "SINGLE": {
+   "count": 204,
+   "area_mm2": 206.84,
+   "visible_count": 32,
+   "visible_area_mm2": 4.98,
+   "z_layers": 108
+  },
+  "NIBBLE": {
+   "count": 3072,
+   "area_mm2": 308.88,
+   "visible_count": 1222,
+   "visible_area_mm2": 116.08,
+   "z_layers": 277
+  },
+  "ISLAND": {
+   "count": 37,
+   "area_mm2": 123.34,
+   "visible_count": 0,
+   "visible_area_mm2": 0,
+   "z_layers": 31
+  },
+  "TIP": {
+   "count": 4,
+   "area_mm2": 0.21,
+   "visible_count": 1,
+   "visible_area_mm2": 0.21,
+   "z_layers": 4
+  }
+ }
+}

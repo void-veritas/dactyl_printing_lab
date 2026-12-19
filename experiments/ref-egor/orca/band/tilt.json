@@ -1,0 +1,195 @@
+{
+ "axis": [
+  0.8461906714570306,
+  0.4922015965367325,
+  -0.2042031731041201
+ ],
+ "axis_horizontal": [
+  0.8644049557661045,
+  0.5027962534138444,
+  0.0
+ ],
+ "total_deg": 110.86594921312565,
+ "runs": [
+  {
+   "name": "ref",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 1349,
+    "45-60": 546,
+    "60-90": 0,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 275,
+   "upfacing_lt15deg_mm2": 403,
+   "part_faces_flatter_than_31_mm2": 1154,
+   "height": 153.8
+  },
+  {
+   "name": "slerp10",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 541,
+    "45-60": 1150,
+    "60-90": 204,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 420,
+   "part_faces_flatter_than_31_mm2": 786,
+   "height": 159.3
+  },
+  {
+   "name": "hor10",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 526,
+    "45-60": 1161,
+    "60-90": 208,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 419,
+   "part_faces_flatter_than_31_mm2": 788,
+   "height": 159.3
+  },
+  {
+   "name": "slerp15",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 35,
+    "45-60": 1534,
+    "60-90": 326,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 407,
+   "part_faces_flatter_than_31_mm2": 840,
+   "height": 160.2
+  },
+  {
+   "name": "hor15",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 22,
+    "45-60": 1539,
+    "60-90": 333,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 408,
+   "part_faces_flatter_than_31_mm2": 880,
+   "height": 160.3
+  },
+  {
+   "name": "slerp20",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 2,
+    "45-60": 1386,
+    "60-90": 508,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 203,
+   "part_faces_flatter_than_31_mm2": 936,
+   "height": 160.0
+  },
+  {
+   "name": "hor20",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 0,
+    "45-60": 1175,
+    "60-90": 720,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 204,
+   "part_faces_flatter_than_31_mm2": 947,
+   "height": 160.0
+  },
+  {
+   "name": "slerp25",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 0,
+    "45-60": 734,
+    "60-90": 1161,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 175,
+   "part_faces_flatter_than_31_mm2": 992,
+   "height": 158.7
+  },
+  {
+   "name": "hor25",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 0,
+    "45-60": 724,
+    "60-90": 1171,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 175,
+   "part_faces_flatter_than_31_mm2": 1015,
+   "height": 158.5
+  },
+  {
+   "name": "slerp30",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 0,
+    "45-60": 148,
+    "60-90": 1747,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 141,
+   "part_faces_flatter_than_31_mm2": 1186,
+   "height": 156.2
+  },
+  {
+   "name": "hor30",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 0,
+    "45-60": 185,
+    "60-90": 1710,
+    "90-181": 0
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 154,
+   "part_faces_flatter_than_31_mm2": 1224,
+   "height": 155.9
+  },
+  {
+   "name": "k2",
+   "band_by_angle_from_horizontal": {
+    "0-31": 0,
+    "31-45": 0,
+    "45-60": 0,
+    "60-90": 0,
+    "90-181": 1895
+   },
+   "band_needs_support_at_31": 0,
+   "bed_contact_mm2": 0,
+   "upfacing_lt15deg_mm2": 0,
+   "part_faces_flatter_than_31_mm2": 106,
+   "height": 113.1
+  }
+ ]
+}

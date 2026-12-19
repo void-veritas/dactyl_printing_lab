@@ -1,0 +1,16 @@
+{
+ "type": "filament",
+ "from": "User",
+ "inherits": "Bambu ABS-GF @BBL X2D",
+ "name": "Bambu ABS-GF @BBL X2D - chamber ctl",
+ "filament_settings_id": [
+  "Bambu ABS-GF @BBL X2D - chamber ctl"
+ ],
+ "activate_chamber_temp_control": [
+  "1"
+ ],
+ "chamber_temperature": [
+  "60"
+ ],
+ "version": "2.5.0.0"
+}

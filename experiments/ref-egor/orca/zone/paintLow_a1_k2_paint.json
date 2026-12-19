@@ -1,0 +1,36 @@
+{
+ "gcode": "/home/claude/dactyl_printing_lab/experiments/ref-egor/orca/a1_k2_paint/a1_k2_paint.gcode.gz",
+ "mesh": "/home/claude/dactyl_printing_lab/experiments/ref-egor/stl/k2_print.stl",
+ "xy_shift": [
+  34.65,
+  24.085
+ ],
+ "align_median_mm": 0.212,
+ "zone_area": 717.8,
+ "top_layer_z": 112.83,
+ "mesh_h": 113.074,
+ "a0": {
+  "area": 550.0,
+  "supported_pct": 42.5,
+  "unsupported_mm2": 316.1,
+  "line_types_pct": {
+   "Outer wall": 100.0
+  }
+ },
+ "a30": {
+  "area": 409.2,
+  "supported_pct": 26.1,
+  "unsupported_mm2": 302.4,
+  "line_types_pct": {
+   "Outer wall": 100.0
+  }
+ },
+ "a45": {
+  "area": 409.2,
+  "supported_pct": 26.2,
+  "unsupported_mm2": 302.1,
+  "line_types_pct": {
+   "Outer wall": 100.0
+  }
+ }
+}

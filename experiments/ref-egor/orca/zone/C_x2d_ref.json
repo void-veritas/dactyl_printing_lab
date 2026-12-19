@@ -1,0 +1,37 @@
+{
+ "gcode": "/home/claude/dactyl_printing_lab/experiments/ref-egor/orca/x2d_ref/x2d_ref.gcode.gz",
+ "mesh": "/home/claude/dactyl_printing_lab/experiments/ref-egor/stl/ref_print.stl",
+ "xy_shift": [
+  90.034,
+  65.183
+ ],
+ "align_median_mm": 0.216,
+ "zone_area": 2579.1,
+ "top_layer_z": 153.51,
+ "mesh_h": 153.794,
+ "a59": {
+  "area": 90.6,
+  "supported_pct": 42.3,
+  "unsupported_mm2": 52.3,
+  "line_types_pct": {
+   "Outer wall": 51.4,
+   "Overhang wall": 41.3,
+   "none<0.6mm": 4.7,
+   "Inner wall": 2.1,
+   "Bridge": 0.3,
+   "Gap infill": 0.3
+  }
+ },
+ "a45": {
+  "area": 246.5,
+  "supported_pct": 21.5,
+  "unsupported_mm2": 193.6,
+  "line_types_pct": {
+   "Outer wall": 81.6,
+   "Overhang wall": 16.0,
+   "none<0.6mm": 1.4,
+   "Inner wall": 1.0,
+   "Gap infill": 0.1
+  }
+ }
+}

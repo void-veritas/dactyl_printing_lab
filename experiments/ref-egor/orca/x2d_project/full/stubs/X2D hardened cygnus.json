@@ -1,0 +1,12 @@
+{
+ "type": "machine",
+ "from": "User",
+ "inherits": "Bambu Lab X2D 0.4 nozzle",
+ "name": "Bambu Lab X2D 0.4 nozzle - hardened (cygnus)",
+ "printer_settings_id": "Bambu Lab X2D 0.4 nozzle - hardened (cygnus)",
+ "nozzle_type": [
+  "hardened_steel",
+  "hardened_steel"
+ ],
+ "version": "2.5.0.0"
+}

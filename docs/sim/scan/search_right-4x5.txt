@@ -1,0 +1,25 @@
+[vis] casting rays: 7955 faces x 61 view dirs ...
+/usr/local/lib/python3.13/site-packages/trimesh/triangles.py:550: RuntimeWarning: divide by zero encountered in divide
+  inverse_denominator = 1.0 / (dot00 * dot11 - dot01 * dot01)
+/usr/local/lib/python3.13/site-packages/trimesh/triangles.py:555: RuntimeWarning: invalid value encountered in subtract
+  barycentric[:, 0] = 1 - barycentric[:, 1] - barycentric[:, 2]
+mesh: /home/claude/ext/dm/right-4x5_body.stl
+faces=7955 area=54065 mm2  user-frame extent=[131.5, 148.4, 45.8] mm
+visible area (vis>=0.05) = 32388 mm2 (59.9% of total); vis-weighted = 17023 mm2
+layer_h=0.16  overhang_limit=64.0 deg from vertical
+
+orientation     build_dir(user)          shallow<30   flat slope<45   wall supVis% supTot mm2 cusp um  extent
+upright         [0.0, 0.0, 1.0]               24.18   0.81    38.94  48.56    0.01       3560    82.9  [131.5, 148.4, 45.8]
+flipped         [0.0, 0.0, -1.0]               0.03    0.0    38.94  48.56   19.25       4463    82.9  [131.5, 148.4, 45.8]
+
+visibility-weighted slope histogram (% of visible area), phi = normal vs build +Z:
+  upright: flat_up 0-3=0.81, up 3-15=4.91, up 15-30=19.28, up 30-45=13.82, up 45-60=11.75, wall 60-120=48.56, down 120-135=0.76, down 135-177 (support)=0.12, flat_down 177-180=0.0
+  flipped: flat_up 0-3=0.0, up 3-15=0.0, up 15-30=0.03, up 30-45=0.09, up 45-60=0.76, wall 60-120=48.56, down 120-135=11.75, down 135-177 (support)=38.0, flat_down 177-180=0.81
+
+search over 400 build directions; best 5 by score (= 1.0*shallow + 2.0*supVis + 0.2*supTot%):
+  tilt   azim shallow<30 slope<45 supVis% supTot mm2   score  extent
+  70.9 -134.8       2.19     19.7    0.27        563     2.9  [69.9, 141.8, 156.6]
+  74.8 -122.4       2.01    18.67    0.37        579     3.0  [67.0, 143.2, 157.2]
+  90.7 -125.3       1.39    22.29    0.77        623     3.2  [47.4, 140.8, 161.8]
+ 118.5   46.5       0.07     22.9    1.52        422     3.3  [92.9, 141.5, 146.1]
+ 105.5   61.8       0.53    18.93    1.32        470     3.3  [68.6, 143.3, 156.1]
