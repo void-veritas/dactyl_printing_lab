@@ -1,0 +1,38 @@
+{
+ "enable_support": "0",
+ "brim_object_gap": "0",
+ "brim_width": "7",
+ "brim_use_efc_outline": "1",
+ "textured_plate_temp": [
+  "100",
+  "90"
+ ],
+ "textured_plate_temp_initial_layer": [
+  "100",
+  "90"
+ ],
+ "close_fan_the_first_x_layers": [
+  "15",
+  "3"
+ ],
+ "initial_layer_speed": [
+  "20",
+  "20",
+  "20",
+  "50",
+  "50",
+  "50"
+ ],
+ "initial_layer_infill_speed": [
+  "40",
+  "40",
+  "40",
+  "105",
+  "105",
+  "105"
+ ],
+ "nozzle_temperature_initial_layer": [
+  "270",
+  "260"
+ ]
+}
