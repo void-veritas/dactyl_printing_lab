@@ -59,6 +59,11 @@ ms = re.sub(r'\s*<metadata key="(thumbnail_file|thumbnail_no_light_file|top_file
 open(f'{w}/Metadata/model_settings.config', 'w').write(ms)
 ps = json.load(open(f'{w}/Metadata/project_settings.config'))
 ps.update(over)
+# Orca/BS reload only keys listed in different_settings_to_system[0]; others fall back to the system preset
+lst = ps['different_settings_to_system'][0].split(';')
+for k in over:
+    if k not in lst: lst.append(k)
+ps['different_settings_to_system'][0] = ';'.join(sorted(lst))
 open(f'{w}/Metadata/project_settings.config', 'w').write(json.dumps(ps, indent=4))
 if os.path.exists(out): os.remove(out)
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
