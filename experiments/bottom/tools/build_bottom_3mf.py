@@ -65,7 +65,7 @@ ps.update(over)
 lst = ps['different_settings_to_system'][0].split(';')
 fl = ps['different_settings_to_system'][1].split(';') if ps['different_settings_to_system'][1] else []
 for k in over:
-    if isinstance(over[k], list):
+    if k.startswith(('textured_plate', 'nozzle_temperature', 'close_fan', 'hot_plate', 'eng_plate', 'fan_', 'filament_')):
         if k not in fl: fl.append(k)
     elif k not in lst: lst.append(k)
 ps['different_settings_to_system'][1] = ';'.join(sorted(fl))
