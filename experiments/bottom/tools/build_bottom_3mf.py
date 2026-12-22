@@ -4,22 +4,24 @@ holder from Egor's STL laid flat as in source plate 21.
 usage: build_bottom_3mf.py v3_unzipped_dir bottom_npz holder_print.stl layout.pkl out.3mf"""
 import sys, os, re, json, shutil, zipfile, pickle, numpy as np, trimesh
 src, bnpz, hstl, lay, out = sys.argv[1:6]
-mask = np.load(sys.argv[6]) if len(sys.argv) > 6 else None   # support-enforcer faces of the bottom mesh
+mask = np.load(sys.argv[6]) if len(sys.argv) > 6 and sys.argv[6] else None   # support-enforcer faces of the bottom mesh
 over = json.load(open(sys.argv[7])) if len(sys.argv) > 7 else {'enable_support': '0'}
 L = pickle.load(open(lay, 'rb'))
-d = np.load(bnpz); BV = d['V'] - d['V'].min(0); BF = d['F']
+d = np.load(bnpz); BV = d['V'] - (d['ref_min'] if 'ref_min' in d.files else d['V'].min(0)); BF = d['F']
+holders = os.environ.get('NO_HOLDERS') is None
 H = trimesh.load(hstl); HV = H.vertices - H.vertices.min(0); HF = H.faces
-def mirror(V, F):
-    V = V.copy(); V[:, 0] = V[:, 0].max() - V[:, 0]; return V, F[:, [0, 2, 1]]
+def mirror(V, F, xmax=None):
+    V = V.copy(); V[:, 0] = (V[:, 0].max() if xmax is None else xmax) - V[:, 0]; return V, F[:, [0, 2, 1]]
 def rotz(V, deg):
     t = np.radians(deg); R = np.array([[np.cos(t), -np.sin(t), 0], [np.sin(t), np.cos(t), 0], [0, 0, 1]]); return V @ R.T
 parts = []
 # A: bottom as is, shifted
 parts.append(('cygnus_3x5_bottom_wireless L', BV + [L['sx'], L['sy'], 0], BF, True, mask))
-MV, MF = mirror(BV, BF)
+XMAX = float(d['ref_max'][0] - d['ref_min'][0]) if 'ref_max' in d.files else None
+MV, MF = mirror(BV, BF, XMAX)
 # footprint B in nest was the mirrored mesh (obj10 = source mirror item); recompute same: obj10 min-shifted == mirror of obj6 min-shifted (checked by bounds)
 parts.append(('cygnus_3x5_bottom_wireless R (mirror)', rotz(MV, 15) + [L['tx'], L['ty'], 0], MF, True, mask))
-for i, (x0, y0, x1, y1) in enumerate(L['spots']):
+for i, (x0, y0, x1, y1) in enumerate(L['spots'] if holders else []):
     V, F = (HV, HF) if i == 0 else mirror(HV, HF)
     parts.append(('controller_holder_supermini_wireless' + (' (mirror)' if i else ''), V + [x0, y0, 0], F, False, None))
 w = 'build_tmp'; shutil.rmtree(w, ignore_errors=True); shutil.copytree(src, w)
@@ -61,8 +63,12 @@ ps = json.load(open(f'{w}/Metadata/project_settings.config'))
 ps.update(over)
 # Orca/BS reload only keys listed in different_settings_to_system[0]; others fall back to the system preset
 lst = ps['different_settings_to_system'][0].split(';')
+fl = ps['different_settings_to_system'][1].split(';') if ps['different_settings_to_system'][1] else []
 for k in over:
-    if k not in lst: lst.append(k)
+    if isinstance(over[k], list):
+        if k not in fl: fl.append(k)
+    elif k not in lst: lst.append(k)
+ps['different_settings_to_system'][1] = ';'.join(sorted(fl))
 ps['different_settings_to_system'][0] = ';'.join(sorted(lst))
 open(f'{w}/Metadata/project_settings.config', 'w').write(json.dumps(ps, indent=4))
 if os.path.exists(out): os.remove(out)
